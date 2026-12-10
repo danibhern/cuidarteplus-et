@@ -1,0 +1,10 @@
+BACKEND/node_modules
+FRONTEND/node_modules
+.env
+**/.env
+**/node_modules/
+**/dist/
+**/coverage/
+**/reports/
+BACKEND/uploads/*
+!BACKEND/uploads/.gitkeep
